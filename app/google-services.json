@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "798032191275",
+    "project_id": "qr-scanner-e33b2",
+    "storage_bucket": "qr-scanner-e33b2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:798032191275:android:c34640de88956df327ef6e",
+        "android_client_info": {
+          "package_name": "com.example.qrhub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBK9dQtUKu2W8WVM_7kMZfEtcfL020turM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
